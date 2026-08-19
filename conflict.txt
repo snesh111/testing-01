@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Master branch different update
+=======
+Feature branch update
+>>>>>>> my-new-feature
