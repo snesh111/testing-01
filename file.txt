@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Hello DevOphdfdfjh
+=======
+Hello DevOp kjdfhkjshs
+>>>>>>> feature
